@@ -26,7 +26,7 @@ LICENSE        MIT (code only)
 | Corrected BatchNorm re-estimation (shuffled batches) | `notebooks/step7b_adabn_fix.ipynb` | `results/step7b_adabn_fix_output.txt` |
 | Earlier development steps (not in the paper's tables) | `step1` to `step4` notebooks | `results/step1_*`, `results/step2_*` |
 
-TODO before publishing: confirm each row against the paper, and add the outputs for steps 3 and 4 if any number in the paper depends on them.
+Steps 3 and 4 (baseline development and the QTC-style head-to-head) are included as notebooks only. Every number in the paper's tables comes from the outputs listed above (the step 6 output contains the `sizematch`, `recal`, `recal_n100` and QTC-style columns).
 
 ## Known issue, fixed in step 7b
 
@@ -53,4 +53,4 @@ See Section 5 of the paper: no guarantee for `sizematch`, simulated pruning with
 
 ## Citation
 
-TODO: add the arXiv identifier after the preprint is posted.
+Preprint (not peer reviewed): Mehata, P. (2026). *When Is Conformal Calibration Reusable After Compression? An Empirical Study with a Label-Free Baseline.* Zenodo. https://doi.org/10.5281/zenodo.24579291 (concept DOI, always resolves to the latest version; v1: https://doi.org/10.5281/zenodo.24579292)
